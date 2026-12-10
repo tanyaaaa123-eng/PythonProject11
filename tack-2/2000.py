@@ -1,0 +1,12 @@
+print("x y z w")
+for x in 0,1:
+    for y in range(2):
+        for z in [0,1]:
+            for w in (0,1):
+                F = (x or y) and not(y==z) and (not w)
+                # Когда F по таблице истинно
+                if F:
+                # когда f ложно
+                if not F:
+                # когда и ложно и истинно
+                    print(x,y,z,w,F)
