@@ -30,4 +30,13 @@ for x in 0,1:
                 # когда f ложно
                 if not F:
                 # когда и ложно и истинно
-                    print(x,y,z,w,F)
+                    print(x,y,)
+##############################################################
+#args
+def f (name, age):
+    return f"Клиенту {name} исполнилось {age} лет"
+data = ["",87]
+print(f(*data))
+#kwards - keyword arguments
+data_k = {"name":"ANTON","age":67}
+print(f(**data_k))
